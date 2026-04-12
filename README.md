@@ -1,86 +1,123 @@
-# 👨‍💻 Avinash Padaki  
-### AI-Driven DevOps Architect | Azure | MCP | Enterprise Automation
+# 👨‍💻 Avinash Padaki
 
-🚀 **Experienced DevOps & Platform Engineering professional specializing in building enterprise-scale CI/CD platforms, Azure-native architectures, and AI-powered DevOps automation systems.**
+### AI-Driven DevOps Architect | Azure | CI/CD | DevSecOps | MCP | LLMOps | Enterprise Platform Engineering | Automation Blueprint Builder
 
----
-
-## 🔥 What I Do
-- ⚙️ Design **end-to-end CI/CD pipelines** (Azure DevOps, GitHub)
-- ☁️ Build **scalable Azure architectures** (App Services, Function Apps, APIM, Key Vault, Storage)
-- 🧠 Develop **AI-powered DevOps systems (MCP Servers, Kiro CLI agents)**
-- 🔐 Implement **DevSecOps practices (SonarCloud, Snyk, governance controls)**
-- 📦 Build **artifact & package management strategies (Azure Artifacts, NuGet)**
+🚀 **Senior DevOps and Platform Engineering professional focused on building reusable enterprise delivery platforms across Azure, GitHub, Azure DevOps, and on-prem ecosystems.**
+I design **SOC2-aligned CI/CD blueprints, Azure Bicep architectures, release orchestration frameworks, package modernization strategies, and AI-powered DevOps automation systems** that scale across teams and environments.
 
 ---
 
-## 🧠 Key Expertise
-- Azure DevOps (YAML, Multi-stage pipelines, Templates)
-- GitHub Enterprise (PR workflows, governance)
-- Infrastructure as Code (Bicep, ARM, Terraform)
-- AI + DevOps (MCP, Automation Agents, Kiro CLI)
-- Angular, .NET, Python CI/CD
-- IIS & On-Prem Deployments
+## 🔥 What I Build
+
+* ⚙️ **Reusable Azure DevOps YAML frameworks** for build, deploy, promotion, and governance
+* ☁️ **Azure infrastructure blueprints** using Bicep for App Services, Function Apps, Key Vault, Storage, App Insights, Event Grid, APIM, and supporting services
+* 🧠 **AI-powered DevOps and MCP integration patterns** for Kiro CLI, automation agents, prompt workflows, and intelligent pipeline operations
+* 🔐 **DevSecOps and compliance-aligned delivery models** with SonarCloud, secure variable strategies, approval gates, and SOC2-oriented controls
+* 🏢 **Hybrid deployment automation** spanning Azure cloud and on-prem IIS / Windows environments
+* 📦 **Artifact and package modernization** using Azure Artifacts, Universal Packages, and NuGet migration strategies
 
 ---
 
-## 🚀 Featured Projects
+## 🧠 Core Expertise
 
-### 🤖 MCP DevOps Automation Server
-AI-powered system that:
-- Creates branches from Jira stories  
-- Triggers CI/CD pipelines  
-- Runs SonarCloud checks  
-- Deploys infrastructure and applications  
-- Updates Jira & Confluence automatically  
-
----
-
-### ⚙️ Azure DevOps Enterprise YAML Framework
-Reusable pipeline templates with:
-- Multi-environment deployments (Dev → QA → Prod)  
-- Conditional builds  
-- Automated versioning strategy  
-- SonarCloud integration  
+* Azure DevOps (multi-stage YAML, templates, environments, approvals)
+* GitHub Enterprise and repository governance
+* Infrastructure as Code (Bicep, ARM, Terraform)
+* Azure architecture for cloud-native and hybrid workloads
+* MCP, LLMOps, prompt engineering, and AI-assisted DevOps workflows
+* Release management and multi-tenant deployment orchestration
+* Azure Artifacts, package lifecycle management, and feed strategy
+* On-prem IIS, WinRM, Windows Services, and operational deployment automation
+* CI/CD for .NET, Angular, and Python platforms
 
 ---
 
-### 🏗 Azure Bicep Enterprise Architecture
-Complete infrastructure setup including:
-- Resource Groups  
-- Key Vault, App Configuration  
-- Function Apps, App Services  
-- Event Grid, Storage  
-- Integrated CI/CD deployment  
+## 🚀 Featured Repository Themes
+
+### 🤖 Agentic AI DevOps Blueprint
+
+A reusable blueprint that brings together:
+
+* Azure DevOps pipeline templates
+* Azure Bicep infrastructure modules
+* SOC2-aligned delivery controls
+* MCP agent integration patterns
+* Variable group and secret management standards
+* On-prem deployment automation
+* Release orchestration and package modernization
 
 ---
 
-### 📦 Azure Artifacts Migration (NuGet → Cloud)
-- Migrated on-prem NuGet to Azure Artifacts  
-- Designed versioning strategy  
-- Enabled secure and scalable package management  
+### ⚙️ Enterprise YAML Platform Engineering
+
+Reusable pipeline design patterns with:
+
+* multi-environment promotion flows
+* conditional execution logic
+* artifact standardization
+* secure environment separation
+* deployment governance and approvals
+
+---
+
+### 🏗 Azure Bicep + Delivery Architecture
+
+Azure-native architecture patterns covering:
+
+* infrastructure provisioning through reusable modules
+* application hosting patterns
+* managed identity and Key Vault integration
+* deployment-ready environment design
+* CI/CD-friendly infrastructure outputs
+
+---
+
+### 🏢 Hybrid Release and Operations Automation
+
+Blueprints for:
+
+* Azure + on-prem deployment models
+* IIS and Windows service automation
+* health checks and operational controls
+* release orchestration for multi-instance deployments
+
+---
+
+### 📦 Package and Artifact Modernization
+
+Patterns for:
+
+* Azure Artifacts adoption
+* NuGet migration from legacy systems
+* versioning and retention strategies
+* reusable artifact publishing workflows
 
 ---
 
 ## 🛠 Tech Stack
-Azure • Azure DevOps • GitHub Enterprise • Bicep • Terraform • Python • .NET • Angular • SonarCloud • Snyk • MCP • Kiro CLI
+
+**Azure · Azure DevOps · GitHub Enterprise · Bicep · Terraform · YAML · .NET · Angular · Python · Azure Artifacts · SonarCloud · Snyk · MCP · Kiro CLI · IIS · WinRM**
 
 ---
 
-## 📊 DevOps Philosophy
-> Automate everything. Govern intelligently. Scale with AI.
+## 📊 Engineering Focus
+
+> Build reusable platforms, govern with precision, and accelerate delivery through intelligent automation.
 
 ---
 
 ## 🧭 Vision
-Building **self-healing, AI-driven DevOps platforms** that reduce manual effort and accelerate delivery.
+
+Building **AI-enabled DevOps platforms and architecture blueprints** that unify cloud, on-prem, security, compliance, and delivery automation into one scalable operating model.
 
 ---
 
 ## 📈 GitHub Stats
-![Avinash's GitHub stats](https://github-readme-stats.vercel.app/api?username=avinashpadaki&show_icons=true&theme=radical)
+
+![Avinash's GitHub stats](https://github-readme-stats.vercel.app/api?username=avinashpadaki\&show_icons=true\&theme=radical)
 
 ---
 
 ## 🔗 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/avinash-padaki-01800228
+
+* LinkedIn: https://www.linkedin.com/in/avinash-padaki-01800228
