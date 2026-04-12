@@ -1,7 +1,7 @@
 # 👨‍💻 Avinash Padaki  
 ### AI-Driven DevOps Architect | Azure | MCP | Enterprise Automation
 
-🚀 Senior DevOps Engineer specializing in building **enterprise-scale CI/CD platforms**, **Azure-native architectures**, and **AI-powered DevOps automation systems**.
+🚀 **Experienced DevOps & Platform Engineering professional specializing in building enterprise-scale CI/CD platforms, Azure-native architectures, and AI-powered DevOps automation systems.**
 
 ---
 
