@@ -5,7 +5,6 @@
     width="100%"
   />
 </p>
-<p align="center"><img src="banner.svg" alt="Avinash Padaki — Azure · DevSecOps · Agentic AI · Governed Delivery at Scale" width="100%"></p>
 
 <h1 align="center">Hi 👋, I'm Avinash Padaki from Canada 🇨🇦</h1>
 
