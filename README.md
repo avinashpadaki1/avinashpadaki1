@@ -77,6 +77,11 @@ Through my independent lab, **[Aurelumis Labs](https://github.com/Aurelumis-Labs
 | **Artifact & Release Governance** | Delivered governance over artifacts and release promotion. |
 
 ---
+## ✍️ Writing
+
+- **[Zero-Downtime Code-Signing Migration: DigiCert → Azure Trusted Signing](https://medium.com/@avinashpadaki1/zero-downtime-code-signing-migration-digicert-azure-trusted-signing-1ccbdab007a2)** — moving Windows code signing to a managed cloud service: secretless pipeline auth, short-lived certs, zero release downtime. *(Medium)*
+
+---
 
 ## 🧪 Independent & Open-Source Projects
 
