@@ -16,7 +16,7 @@
 <p align="center"><i>Engineering reliable platforms. Automating intelligent delivery.</i></p>
 
 <p align="center">
-  <a href="https://aurelumis-labs.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-aurelumis--labs-0d7a6b?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
+  <a href="https://portfolio.aurelumislabs.ca/"><img src="https://img.shields.io/badge/Portfolio-aurelumis--labs-0d7a6b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/avinash-padaki-01800228"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/Aurelumis-Labs"><img src="https://img.shields.io/badge/Aurelumis_Labs-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Aurelumis Labs"></a>
   <img src="https://komarev.com/ghpvc/?username=avinashpadaki1&style=for-the-badge&color=2dd4bf" alt="Profile views">
@@ -203,7 +203,7 @@ Through my independent lab, **[Aurelumis Labs](https://github.com/Aurelumis-Labs
 ## 🤝 Connect With Me
 
 <p>
-  <a href="https://aurelumis-labs.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0d7a6b?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
+  <a href="https://portfolio.aurelumislabs.ca/"><img src="https://img.shields.io/badge/Portfolio-0d7a6b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/avinash-padaki-01800228"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/Aurelumis-Labs"><img src="https://img.shields.io/badge/Aurelumis_Labs-181717?style=for-the-badge&logo=github&logoColor=white" alt="Aurelumis Labs"></a>
 </p>
