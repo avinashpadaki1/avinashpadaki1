@@ -30,7 +30,7 @@ I'm a **Senior DevOps & Cloud Infrastructure Engineer** with **15+ years** (sinc
 
 Through my independent lab, **[Aurelumis Labs](https://github.com/Aurelumis-Labs)**, I build governed DevOps tooling in the open — decisions recorded as ADRs, security on every pull request, zero licence cost.
 
-- 🔭 Currently building **[Aurelumis Beacon](https://github.com/Aurelumis-Labs/aurelumis-beacon)** — governed DevOps intelligence: Kafka events, a Claude agent grounded in ADRs & runbooks, DORA metrics by role.
+- 🔭 Currently building **[Aurelumis Beacon](https://github.com/Aurelumis-Labs/aurelumis-beacon)** — governed DevOps intelligence, early build: signed webhook ingestion works today; a Claude agent over ADRs & runbooks and DORA metrics are planned.
 - 🎯 Preparing for the **Claude Certified Architect – Foundations** certification.
 - 📍 Based in Toronto, Canada.
 
@@ -87,13 +87,10 @@ Through my independent lab, **[Aurelumis Labs](https://github.com/Aurelumis-Labs
 
 | Project | What it is |
 |---|---|
-| **[aurelumis-beacon](https://github.com/Aurelumis-Labs/aurelumis-beacon)** | Governed DevOps intelligence — Kafka events, a Claude agent grounded in ADRs & runbooks, DORA metrics by role. |
-| **[incident-copilot](https://github.com/Aurelumis-Labs/incident-copilot)** | Experimental AI-assisted investigation and engineering workflows, evidence-first with human review. |
+| **[aurelumis-beacon](https://github.com/Aurelumis-Labs/aurelumis-beacon)** | Governed DevOps intelligence, early build. Today: signed webhook ingestion and event storage. Planned: Kafka events, a Claude agent grounded in ADRs & runbooks, DORA metrics by role. |
+| **[aurelumis-tracelight](https://github.com/Aurelumis-Labs/aurelumis-tracelight)** | Experimental incident-investigation lab: evidence-linked, rule-based today; AI model calls planned. |
 | **[azure-devops-pipeline-templates](https://github.com/Aurelumis-Labs/azure-devops-pipeline-templates)** | Reusable Azure DevOps YAML templates: build once, deploy many, feature-branch slots, health checks. |
-| **[azure-private-hybrid-blueprint](https://github.com/Aurelumis-Labs/azure-private-hybrid-blueprint)** | Bicep blueprint for a private-by-default Azure workload: private endpoints, managed identity, RBAC. |
 | **[azure-devops-governance-as-code](https://github.com/Aurelumis-Labs/azure-devops-governance-as-code)** | Azure DevOps branch policies as code, dry-run-by-default, with a governance model. |
-| **[helm-aks-reference-deployment](https://github.com/Aurelumis-Labs/helm-aks-reference-deployment)** | Reference Flask-on-Kubernetes deployment with Helm: per-env values, probes, atomic releases, rollback. |
-| **[devops-agent-skills](https://github.com/Aurelumis-Labs/devops-agent-skills)** | Enterprise-grade AI agent skills for Azure DevOps, platform engineering, DevSecOps and release automation. |
 
 *Also on the portfolio: Project Apex (observability PoC, in progress) and ADR-0004 network-access platform (proposed).*
 
